@@ -122,18 +122,18 @@ and keep requests small enough to be rescheduled on a busy shared cluster. Raisi
 
 ## Instructor incident session
 
-To be completed after the session: date and time, what the instructor changed, clues, hypotheses tried
-(and rejected, with the evidence), the deciding evidence, the fix, the verification, and what I would
-improve (monitoring, alerts, runbook).
+The instructor opened the application through its Route and asked me about the work I had done. The
+instructor then opened a Deployment manifest and asked me to explain it. No fault was introduced and I
+was not asked to repair anything, so there was no diagnosis in this session.
 
 | Field | Notes |
 |---|---|
-| Date and time | |
-| Symptoms seen | |
-| Clues | |
-| Hypotheses tried | |
-| Deciding evidence | |
-| Action | |
-| Verification | |
-| Help used | |
-| Prevention | |
+| Date and time | Not recorded |
+| Symptoms seen | None. No fault was introduced |
+| Clues | None |
+| Hypotheses tried | None |
+| Deciding evidence | Not applicable |
+| Action | None. I described my work and explained the Deployment manifest that was opened |
+| Verification | Not applicable. The application was running and unchanged |
+| Help used | None |
+| Prevention | Not applicable |
